@@ -6,11 +6,11 @@ The lab is **instructor-guided** — follow along during the session. Each lab s
 
 ## What's inside
 
-**[Part 1 — Agent Studio fundamentals](Part%201%20-%20AgentLab%20HoL%20Participant%20-%20June%2016.pdf)**
+**[Part 1 — Agent Studio fundamentals](Part%201%20-%20AgentLab%20HoL%20Participant%20-%20June%2016.docx)**
 - **Lab 1: Basic Calculator & Introduction** — create your first agentic workflow, add an agent, assign a task, and run it.
 - **Lab 2: Calculate With Tools** — give your agent custom Python tools, review and edit the tool code, and test the result.
 
-**[Part 2 — Multi-agent workflows & MCP](Part%202%20-%20AgentLab%20HoL%20Participant%20-%20June%2016.pdf)**
+**[Part 2 — Multi-agent workflows & MCP](Part%202%20-%20AgentLab%20HoL%20Participant%20-%20June%2016.docx)**
 - **Lab 3: Multi-Agent MCP** — register an MCP server and orchestrate multiple agents around it.
 - **Lab 4: Chat With Cloudera** — connect an Iceberg MCP server to query data and generate a report.
 
